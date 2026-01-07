@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="./css/reset.css">
+<link rel="stylesheet" href="./css/dashboard.css">
+
+</head>
+<body>
+
+<aside class="sidebar">
+  <h2>MeuPainel</h2>
+  <nav>
+    <a class="active">Dashboard</a>
+    <a>Relatórios</a>
+    <a>Usuários</a>
+  </nav>
+</aside>
+
+<div class="main">
+
+<header>
+  <div id="relogio"></div>
+  <div id="data"></div>
+  <div id="clima"></div>
+  <button onclick="toggleTema()">🌙</button>
+</header>
+
+<section class="cards">
+  <div class="card">Card 1</div>
+  <div class="card">Card 2</div>
+  <div class="card">Card 3</div>
+</section>
+
+<section class="charts">
+  <canvas id="graficoLinha"></canvas>
+</section>
+
+</div>
+
+<!-- JS -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="./js/main.js"></script>
+<script src="./js/clock.js"></script>
+<script src="./js/weather.js"></script>
+<script src="./js/charts.js"></script>
+<script src="./js/theme.js"></script>
+
+</body>
+</html>
